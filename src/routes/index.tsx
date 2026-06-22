@@ -5,7 +5,7 @@ import Home from "@/container/Homepage";
 import CVPage from "@/container/CV";
 import Todo from "@/container/Todo";
 import Movies from "@/container/Movies";
-import MovieDetail from "@/container/MovieDetail"; // 1. Tambahkan import halaman detail di sini
+import MovieDetail from "@/container/MovieDetail";
 import Layout from "@/components/layout";
 
 export const routes = createBrowserRouter([
@@ -38,7 +38,7 @@ export const routes = createBrowserRouter([
           },
           {
             path: "/movies-page/:id",
-            element: <MovieDetail />, // 2. Ganti elemennya jadi MovieDetail
+            element: <MovieDetail />,
           },
         ],
       },
