@@ -97,11 +97,22 @@ const Movies = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-950 to-slate-900 text-slate-100 px-6 py-10 md:px-12 space-y-12 font-sans">
       
-      {/* HEADER & SEARCH BAR */}
+      {/* ================= HEADER & SEARCH BAR ================= */}
       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 border-b border-slate-800 pb-6">
-        <div>
-          <h1 className="text-3xl font-extrabold tracking-tight text-white">Explore Movies</h1>
-          <p className="text-sm text-slate-400 mt-1">Temukan film favoritmu di sini.</p>
+        <div className="space-y-3">
+          {/* Tombol Back Minimalis */}
+          <button
+            onClick={() => navigate(-1)}
+            className="group flex items-center gap-2 text-xs font-semibold text-slate-400 hover:text-white transition-colors cursor-pointer"
+          >
+            <span className="transition-transform group-hover:-translate-x-0.5">←</span> 
+            Back
+          </button>
+          
+          <div>
+            <h1 className="text-3xl font-extrabold tracking-tight text-white">Explore Movies</h1>
+            <p className="text-sm text-slate-400 mt-1">Temukan film favoritmu di sini.</p>
+          </div>
         </div>
         
         <div className="relative w-full md:max-w-md">
