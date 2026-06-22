@@ -1,19 +1,7 @@
-import Box from "../../components/box";
 import { useNavigate } from "react-router";
 
 const Index = () => {
   const navigate = useNavigate();
-
-  const Experience = [
-    {
-      title: "PT Indivara Group",
-      desc: "Frontend Developer yang mengerjakan 3 Aplikasi Wealth Management System",
-    },
-    {
-      title: "PT Suka Group",
-      desc: "Backend Developer yang mengerjakan 3 Aplikasi Distribution Management System",
-    },
-  ];
 
   const movePage = (url: string, state?: string) => {
     navigate(url, {
