@@ -1,0 +1,2 @@
+export const BASE_URL = "https://api.themoviedb.org/3/";
+export const ACCESS_TOKEN = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI4OGNjODA1ZDIwZDJkZTgyNGQwOWVjNTBiNjJjYmJjZSIsIm5iZiI6MTc4MTc3MTQ0NC42Niwic3ViIjoiNmEzM2FjYjRjYTgwM2U0YzM3YzJlYjc4Iiwic2NvcGVzIjpbImFwaV9yZWFkIl0sInZlcnNpb24iOjF9.gpX6YXw_FudSxKqVLWPWYsUqfZKodZWH0BqYJmIxE7Y";
