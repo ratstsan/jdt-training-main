@@ -1,4 +1,4 @@
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useState} from "react";
 import { useLocation, useParams, useNavigate } from "react-router";
 import MoviesComponent from "../../components/movies";
 import { ACCESS_TOKEN, BASE_URL } from "../../constant";
